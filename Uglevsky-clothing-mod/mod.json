@@ -1,0 +1,9 @@
+json
+{
+    "name": "My First Clothing Mod",
+    "version": "1.0.0",
+    "description": "Uglevsky服装拓展",
+    "author": "Uglevsky",
+    "entry": "dist/main.js",
+    "sdkVersion": 2
+}
